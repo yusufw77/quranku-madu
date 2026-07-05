@@ -4,25 +4,104 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Madu Murni QuranKu</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4fbf7;color:#123}
-.hero{background:linear-gradient(135deg,#0f6b3e,#f4c542);color:white;text-align:center;padding:34px 18px}
-.hero h1{font-size:34px;margin:10px 0}
-.hero p{font-size:17px}
-.container{max-width:760px;margin:auto;padding:16px}
-.card{background:white;border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 8px 22px rgba(0,0,0,.08)}
-img{width:100%;border-radius:16px}
-h2{color:#0f6b3e}
-.badge{display:inline-block;background:#e9f8ef;color:#0f6b3e;padding:8px 12px;border-radius:99px;margin:4px;font-weight:bold}
-.price{font-size:24px;font-weight:bold;color:#0f6b3e}
-.btn{display:block;text-align:center;text-decoration:none;border-radius:14px;padding:15px;margin:12px 0;font-weight:bold}
-.wa{background:#1f8f55;color:white}
-.donasi{background:#42bde8;color:white}
-.footer{text-align:center;font-size:13px;color:#666;padding:25px}
-.float-wa{position:fixed;bottom:16px;left:16px;right:16px;background:#1f8f55;color:white;text-align:center;padding:15px;border-radius:16px;text-decoration:none;font-weight:bold;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4fbf7;
+  color:#123;
+  padding-bottom:90px;
+}
+
+.hero{
+  background:linear-gradient(135deg,#0f6b3e,#f4c542);
+  color:white;
+  text-align:center;
+  padding:34px 18px;
+}
+
+.hero h1{
+  font-size:34px;
+  margin:10px 0;
+}
+
+.hero p{
+  font-size:17px;
+}
+
+.container{
+  max-width:760px;
+  margin:auto;
+  padding:16px;
+}
+
+.card{
+  background:white;
+  border-radius:18px;
+  padding:18px;
+  margin:16px 0;
+  box-shadow:0 8px 22px rgba(0,0,0,.08);
+}
+
+img{
+  width:100%;
+  border-radius:16px;
+}
+
+h2{
+  color:#0f6b3e;
+}
+
+.badge{
+  display:inline-block;
+  background:#e9f8ef;
+  color:#0f6b3e;
+  padding:8px 12px;
+  border-radius:99px;
+  margin:4px;
+  font-weight:bold;
+}
+
+.footer{
+  text-align:center;
+  font-size:13px;
+  color:#666;
+  padding:25px;
+}
+
+.floating-donasi{
+  position:fixed;
+  left:14px;
+  bottom:16px;
+  background:#42bde8;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+  z-index:999;
+}
+
+.floating-wa{
+  position:fixed;
+  right:14px;
+  bottom:16px;
+  background:#1f8f55;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+  z-index:999;
+}
 </style>
 </head>
+
 <body>
 
 <div class="hero">
@@ -54,26 +133,18 @@ h2{color:#0f6b3e}
 
   <div class="card">
     <h2>Pilihan Ukuran</h2>
-    <p><b>100 gr</b> — Rp 1.000</p>
-    <p><b>250 gr</b> — Rp 5.000</p>
-    <p><b>500 gr</b> — Rp 500.000</p>
-    <p><b>1 Kg</b> — Rp 150.000</p>
+    <p><b>100 gr</b> — Rp 15.000</p>
+    <p><b>250 gr</b> — Rp 25.000</p>
+    <p><b>500 gr</b> — Rp 45.000</p>
+    <p><b>1 Kg</b> — Rp 90.000</p>
   </div>
 
   <div class="card">
     <h2>Cara Pemesanan</h2>
-    <p>1. Klik tombol WhatsApp.</p>
+    <p>1. Klik tombol melayang <b>Beli</b>.</p>
     <p>2. Sebutkan ukuran dan jumlah pesanan.</p>
     <p>3. Kirim nama dan alamat lengkap.</p>
     <p>4. Kami informasikan total dan ongkir.</p>
-  </div>
-
-  <div class="card">
-    <h2>Pesan Sekarang</h2>
-    <a class="btn wa" href="https://wa.me/628311822671?text=Assalamu%27alaikum.%20Saya%20ingin%20pesan%20Madu%20Murni.">🛒 Beli via WhatsApp</a>
-  <a class="btn donasi" href="donasi.html">
-🤲 Donasi QuranKu
-</a>
   </div>
 
 </div>
@@ -82,8 +153,12 @@ h2{color:#0f6b3e}
   QuranKu • Dekat dengan Al-Qur’an setiap hari
 </div>
 
-<a class="float-wa" href="https://wa.me/628311822671?text=Assalamu%27alaikum.%20Saya%20ingin%20pesan%20Madu%20Murni.">
-🟢 Pesan Madu via WhatsApp
+<a class="floating-donasi" href="donasi.html">
+🤲 Donasi
+</a>
+
+<a class="floating-wa" href="https://wa.me/628311822671?text=Assalamu%27alaikum.%20Saya%20ingin%20pesan%20Madu%20Murni.">
+🛒 Beli
 </a>
 
 </body>
